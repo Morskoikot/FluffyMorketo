@@ -11,3 +11,5 @@
 /// Trait source for traits added by fortify ability
 #define TRAIT_XENO_FORTIFY "xeno_fortify"
 #define TRAIT_XENO_HUD "xeno_hud"
+/// trait to allow vox tongues make different sounds
+#define TRAIT_VOX_EMOTES_ALLOWED "trait_vox_emotes_allowed"
