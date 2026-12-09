@@ -1,3 +1,9 @@
+/obj/item/organ/tongue/vox
+	organ_traits = TRAIT_VOX_EMOTES_ALLOWED
+	emote_sounds = list(
+		/datum/emote/living/scream::key = 'modular_nova/modules/emotes/sound/emotes/voxscream.ogg',
+	)
+
 /datum/emote/living/vox
 	abstract_type = /datum/emote/living/vox
 	trait_required = TRAIT_VOX_EMOTES_ALLOWED
@@ -34,37 +40,37 @@
 	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
 	sound = 'sound/mobs/humanoids/moth/vox_sigh.ogg'
 
-/datum/emote/living/vox/vhiss
-	key = "hiss"
+/datum/emote/living/vox/vdeathgasp
+	key = "deathgasp"
 	key_third_person = "hisses"
 	message = "hisses!"
 	message_mime = "hisses silently?"
 	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
-	sound = 'sound/mobs/humanoids/moth/vox_hiss.ogg'
+	sound = 'sound/mobs/humanoids/moth/space_vox_deathgasp.ogg'
 
-/datum/emote/living/vox/vhiss
-	key = "hiss"
-	key_third_person = "hisses"
-	message = "hisses!"
-	message_mime = "hisses silently?"
+/datum/emote/living/vclick
+	key = "vclick"
+	key_third_person = "clicks"
+	message = "clicks!"
+	message_mime = "clicks silently?"
 	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
-	sound = 'sound/mobs/humanoids/moth/vox_hiss.ogg'
+	sound = 'sound/mobs/humanoids/moth/vox_click.ogg'
 
-/datum/emote/living/vox/vhiss
-	key = "hiss"
-	key_third_person = "hisses"
-	message = "hisses!"
-	message_mime = "hisses silently?"
+/datum/emote/living/vox/vcough
+	key = "cough"
+	key_third_person = "coughs"
+	message = "coughs!"
+	message_mime = "coughs silently?"
 	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
-	sound = 'sound/mobs/humanoids/moth/vox_hiss.ogg'
+	sound = 'sound/mobs/humanoids/moth/vox_cough.ogg'
 
-/datum/emote/living/vox/vhiss
-	key = "hiss"
-	key_third_person = "hisses"
-	message = "hisses!"
-	message_mime = "hisses silently?"
+/datum/emote/living/vox/vcough2
+	key = "cough"
+	key_third_person = "coughs"
+	message = "coughs!"
+	message_mime = "coughs silently?"
 	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
-	sound = 'sound/mobs/humanoids/moth/vox_hiss.ogg'
+	sound = 'sound/mobs/humanoids/moth/vox_cough2.ogg'
 
 /datum/emote/living/vox/vhiss
 	key = "hiss"
