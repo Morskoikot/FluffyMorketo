@@ -17,14 +17,6 @@
 	abstract_type = /datum/emote/living/vox
 	trait_required = TRAIT_VOX_EMOTES_ALLOWED
 
-/datum/emote/living/vox/vsigh
-	key = "sigh"
-	key_third_person = "sighs"
-	message = "sighs."
-	message_mime = "sighs silently?"
-	emote_type = EMOTE_AUDIBLE | EMOTE_VISIBLE
-	sound = 'sound/mobs/humanoids/moth/vox_sigh.ogg'
-
 /datum/emote/living/vclick
 	key = "vclick"
 	key_third_person = "clicks"
@@ -102,7 +94,7 @@
 	if(isvox(user))
 		return 'sound/mobs/non-humanoids/insect/chitter.ogg'
 
-/datum/emote/living/mousesqueakget_sound(mob/living/user)
+/datum/emote/living/mousesqueak/get_sound(mob/living/user)
 	. = ..()
 	if(isvox(user))
 		return 'sound/mobs/non-humanoids/insect/chitter.ogg'
@@ -111,3 +103,4 @@
 	. = ..()
 	if(isvox(user))
 		return 'sound/mobs/non-humanoids/insect/chitter.ogg'
+
