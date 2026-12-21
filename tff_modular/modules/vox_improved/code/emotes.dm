@@ -76,8 +76,8 @@
 /datum/emote/living/cough/get_sound(mob/living/user)
 	. = ..()
 	if(isvox(user))
-		return pick('sound/mobs/non-humanoids/hiss/lowHiss2.ogg',
-					'sound/mobs/non-humanoids/hiss/lowHiss3.ogg')
+		return pick('tff_modular/modules/vox_improved/sounds/vox_cough.ogg',
+					'tff_modular/modules/vox_improved/sounds/vox_cough2.ogg')
 
 /datum/emote/living/moth/mchitter/get_sound(mob/living/user)
 	. = ..()
